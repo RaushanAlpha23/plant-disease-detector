@@ -1,0 +1,11 @@
+🎯 PUT YOUR .h5 FILE HERE!
+===========================
+
+Filename: efficientnet_finetuned.h5
+
+After placing your model, delete this file.
+
+The backend will automatically load it when you run:
+python main.py
+
+You'll see: ✅ YOUR model loaded! 🎉
